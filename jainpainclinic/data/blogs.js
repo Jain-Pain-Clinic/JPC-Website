@@ -13959,6 +13959,197 @@ const rawBlogs = [
     "bannerAlt": "Older man supporting his back, with an illustrative vertebral compression-fracture overlay and red pain highlight",
     "bannerCaption": "AI-generated illustration. The anatomy overlay highlights the symptom area and is not a diagnostic image.",
     "showTableOfContents": true
+  },
+  {
+    "slug": "finger-locking-when-bending-trigger-finger",
+    "title": "Finger Locking When You Bend It? Could It Be Trigger Finger?",
+    "seoTitle": "Trigger Finger: Symptoms, Causes and Treatment | Jain Pain Clinic",
+    "description": "A finger that clicks, catches or locks can be caused by trigger finger. Learn what is happening, how it is assessed and when splinting, injection or surgery may be discussed.",
+    "keywords": "trigger finger, finger locking when bent, finger clicks when bending, trigger thumb treatment, trigger finger injection, finger stuck in bent position",
+    "excerpt": "A finger that catches when you make a fist or feels stiff in the morning may have trigger finger. Learn why it happens and what treatment involves.",
+    "heroSubtitle": "A click or stuck finger can make simple tasks frustrating. The pattern, severity and effect on hand use help guide treatment.",
+    "tags": ["Hand Pain", "Trigger Finger", "Finger Locking", "Tendon Conditions"],
+    "content": {
+      "intro": "You close your hand around a cup and one finger catches. In the morning, it may feel stiff, click as you straighten it, or need help from the other hand to open fully. This pattern can happen with trigger finger, a condition affecting the tendon that bends the finger. It is usually manageable, but persistent locking can make work and daily tasks difficult. Understanding what is catching helps you choose a sensible next step.",
+      "blocks": [
+        {
+          "type": "section",
+          "heading": "What Is Trigger Finger?",
+          "paragraphs": [
+            "Tendons connect muscles to bones. The flexor tendons that bend the fingers glide through narrow tunnels in the palm and finger. If a tendon or part of its surrounding sheath becomes thickened, it may not slide smoothly through one of these tunnels. The finger can click, catch or temporarily lock as it bends and straightens.",
+            "The name does not mean that a finger has been injured by a trigger-like movement. The thumb can be affected too, and more than one digit may be involved. A tender bump can sometimes be felt near the base of the affected finger on the palm side."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Symptoms: Clicking, Morning Stiffness and Locking",
+          "paragraphs": [
+            "Symptoms often begin gradually. You may first notice soreness or a small tender area in the palm, followed by clicking when you bend or straighten a finger. Stiffness can be more noticeable after rest or on waking. In more persistent cases, the finger gets stuck bent and you have to straighten it with the other hand.",
+            "The problem may interfere with gripping a steering wheel, opening jars, using tools or holding a phone. Tell your clinician which movements trigger the catch and whether the finger releases on its own. That detail helps distinguish occasional clicking from a digit that is becoming fixed or losing function."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Why Does It Happen, and Who Is More Likely to Get It?",
+          "paragraphs": [
+            "Sometimes there is no single cause. Repeated forceful gripping may aggravate symptoms, but trigger finger is not always caused by a particular job or activity. It is more common in people with diabetes and can occur alongside conditions such as rheumatoid arthritis. Mention these health conditions when discussing treatment because they may affect the options and likely response.",
+            "Trigger finger is different from carpal tunnel syndrome, which more often causes tingling or numbness in particular fingers. It is also different from arthritis at a finger joint, where pain and stiffness are centred around the joint itself. More than one condition can coexist, so a clinician should assess the pattern rather than rely on the name alone."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "How Is Trigger Finger Diagnosed?",
+          "paragraphs": [
+            "The diagnosis is often made from your symptoms and a hand examination. The clinician may feel along the palm and affected finger while you bend and straighten it, check movement and note whether the finger locks. Scans are not usually needed for a typical presentation, though investigations may be considered if another cause is suspected.",
+            "Bring examples of the tasks that are difficult and mention how long the finger has been catching. If it is stuck in a bent position, do not repeatedly force it straight to demonstrate the problem; explain what happens and let the clinician examine it safely."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "What Can You Try First?",
+          "paragraphs": [
+            "If symptoms are mild and the finger still moves freely, reducing activities that repeatedly provoke pain may be enough to start. This does not mean stopping all hand use. Try alternating tasks, easing forceful gripping for a short period and keeping the fingers moving within a comfortable range.",
+            "A splint that limits movement of the affected finger, sometimes worn at night, may be discussed when symptoms continue. The right design and duration depend on which joint catches and how stiff the finger is. A poorly fitted splint can irritate the skin or make the hand unnecessarily stiff, so ask a clinician or hand therapist for advice.",
+            "Pain medicines may reduce discomfort for some people but do not necessarily resolve the catching. Check with a pharmacist or clinician before using them if you have other medical conditions, take regular medicines or are unsure whether they are suitable."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "When Are an Injection or Surgery Considered?",
+          "paragraphs": [
+            "If pain or locking continues to affect daily use, a clinician may discuss a corticosteroid injection around the affected tendon sheath. It can help some people, but it is not guaranteed to work or prevent symptoms returning. The expected benefit and risks should be reviewed, especially if you have diabetes, since blood glucose can rise temporarily after a steroid injection.",
+            "An injection is generally aimed at reducing irritation around the tendon so it can glide more freely; it does not physically unlock a finger at the moment it is given. Tell the clinician if you have had an earlier injection, what changed afterwards and whether symptoms returned. This helps make the next step a considered choice rather than repeating a treatment without reviewing its effect. Ask how soon you should expect a change and what to do if the finger remains locked or becomes more painful.",
+            "A hand-surgery opinion may be considered when symptoms persist despite appropriate non-surgical care, recur, or the finger remains locked. Trigger finger release aims to give the tendon more room to glide. It is a small procedure, but recovery, wound care, stiffness and other risks should be discussed before deciding. Surgery is not needed for every clicking finger."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "When Should You Get Your Finger Assessed?",
+          "paragraphs": [
+            "Arrange a review if clicking or locking is not settling, the finger is becoming harder to straighten, or hand use is being affected. Seek prompt care if a finger becomes suddenly very painful, red and hot, or you develop marked swelling or fever. A finger that is persistently locked deserves assessment rather than repeated forceful attempts to release it.",
+            "For a Jain Pain Clinic consultation, bring a list of medicines and relevant conditions such as diabetes or rheumatoid arthritis. Explain when the catching happens and what you can no longer do comfortably. The assessment should establish whether the tendon is the likely source and match treatment to how much the problem affects your hand."
+          ]
+        }
+      ]
+    },
+    "resources": [
+      {"title": "Trigger finger", "href": "https://www.nhs.uk/conditions/trigger-finger/", "source": "NHS"},
+      {"title": "Trigger finger", "href": "https://www.gloshospitals.nhs.uk/our-services/services-we-offer/trauma-orthopaedics/hand-clinic/hand-conditions/trigger-finger/", "source": "Gloucestershire Hospitals NHS Foundation Trust"},
+      {"title": "Trigger finger release in adults", "href": "https://www.hweclinicalguidance.nhs.uk/all-clinical-areas-documents/surgery-general-plastic/trigger-finger-release-in-adults/", "source": "Hertfordshire and West Essex Clinical Guidance"}
+    ],
+    "faqs": [
+      {"question": "Why does my finger lock when I bend it?", "answer": ["One possible cause is trigger finger, where a flexor tendon does not glide smoothly through its tunnel. A clinician can assess whether this explains your symptoms."]},
+      {"question": "Is trigger finger worse in the morning?", "answer": ["Stiffness and catching can be more noticeable after rest or on waking. Persistent symptoms or difficulty straightening the finger should be assessed."]},
+      {"question": "Will trigger finger go away without treatment?", "answer": ["Some mild cases improve, though this can take time. If the finger keeps locking, becomes difficult to straighten or interferes with daily activities, discuss treatment with a clinician."]},
+      {"question": "Does a steroid injection cure trigger finger?", "answer": ["An injection may reduce symptoms for some people, but it is not guaranteed to work permanently. Recurrence and individual factors should be part of the discussion."]},
+      {"question": "When is surgery needed for trigger finger?", "answer": ["Surgery may be discussed when persistent or recurrent locking significantly affects function despite appropriate non-surgical care, or when the finger remains locked."]}
+    ],
+    "canonicalPath": "/blog/finger-locking-when-bending-trigger-finger",
+    "ogImage": "/assets/blog/trigger-finger-locking-hero.png",
+    "category": "Hand Pain",
+    "readTime": "7 min read",
+    "author": "Jain Pain Clinic",
+    "authorImage": "/assets/logo.png",
+    "publishedAt": "2026-11-26",
+    "publishedLabel": "November 26, 2026",
+    "cardImage": "/assets/blog/trigger-finger-locking-hero.png",
+    "cardAlt": "Man examining a finger that catches, with a subtle flexor tendon illustration and localized pain highlight",
+    "bannerImage": "/assets/blog/trigger-finger-locking-hero.png",
+    "bannerAlt": "Man examining a finger that catches, with a subtle flexor tendon illustration and localized pain highlight",
+    "bannerCaption": "AI-generated illustration. The anatomy overlay highlights the symptom area and is not a diagnostic image.",
+    "showTableOfContents": true
+  },
+  {
+    "slug": "burning-ball-of-foot-mortons-neuroma",
+    "title": "Burning Pain in the Ball of Your Foot: Could It Be Morton’s Neuroma?",
+    "seoTitle": "Morton’s Neuroma: Burning Ball-of-Foot Pain | Jain Pain Clinic",
+    "description": "Burning or shooting pain near the toes, or feeling like a pebble is in your shoe, may be Morton’s neuroma. Learn how it is assessed and what treatment can help.",
+    "keywords": "Morton's neuroma, burning pain ball of foot, pebble in shoe feeling, forefoot pain when walking, pain between toes, Morton's neuroma treatment",
+    "excerpt": "A pebble-like feeling or burning pain near the toes can be a sign of Morton’s neuroma. Learn how footwear, assessment and treatment options fit together.",
+    "heroSubtitle": "Pain between the toes can come from an irritated nerve, but other forefoot problems can feel similar. Location and examination matter.",
+    "tags": ["Foot Pain", "Morton’s Neuroma", "Nerve Pain", "Forefoot Pain"],
+    "content": {
+      "intro": "It feels as if a small stone is stuck inside your shoe. After walking for a while, burning or shooting pain spreads from the ball of your foot towards the toes. You loosen your shoe or take it off, and the discomfort eases. This pattern can happen with Morton’s neuroma, a painful irritation and thickening around a nerve in the forefoot. It is a common search when the sole hurts near the toes, but it is not the only possible cause.",
+      "blocks": [
+        {
+          "type": "section",
+          "heading": "What Is Morton’s Neuroma?",
+          "paragraphs": [
+            "Despite its name, Morton’s neuroma is not usually a nerve tumour. It describes thickening and irritation around one of the small nerves that pass between the long bones of the foot and into the toes. It most often affects the space between the third and fourth toes, though another web space can be involved.",
+            "When the forefoot is squeezed, the irritated nerve can be compressed between nearby structures. That may produce burning, tingling, a sharp electric pain or a sensation that something is under the ball of the foot. Symptoms can travel into the neighbouring toes and may ease when you remove footwear or rest."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Why Can Shoes and Walking Trigger It?",
+          "paragraphs": [
+            "Narrow shoes and high heels can increase pressure across the forefoot. Long periods of walking, running or standing may also bring on symptoms, particularly if the shoe has a tight toe box or thin sole. Foot shape and other conditions, including bunions or toe deformities, may affect how pressure is distributed.",
+            "Notice whether the pain starts after a certain distance, improves when you remove your shoe, or occurs in one specific space between the toes. This pattern is more useful than simply saying “my foot hurts,” and can help distinguish nerve irritation from pain under the heel or from a more general forefoot problem."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Could It Be Something Else?",
+          "paragraphs": [
+            "Pain in the ball of the foot can also come from joint irritation, a stress injury, a toe deformity, inflammation or other nerve problems. Diabetes can cause nerve symptoms in both feet, while a sudden hot, red and swollen joint may have a different cause that needs prompt attention. A specific diagnosis matters because the right footwear or treatment depends on what is producing the pain.",
+            "Our guide to [heel pain and plantar fasciitis](/blog/heel-pain-in-morning-plantar-fasciitis) covers pain under the heel, which is a different location and often has a different pattern. Do not assume that every sole-of-foot pain is plantar fasciitis or Morton’s neuroma."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "How Is Morton’s Neuroma Assessed?",
+          "paragraphs": [
+            "A clinician will ask where the pain starts, whether it radiates into particular toes, what shoes and activities make it worse and whether there is numbness or tingling. Examination may include checking the forefoot, toe sensation and whether pressure between the metatarsal bones reproduces your familiar symptoms.",
+            "The diagnosis is often based on the history and examination. Ultrasound or another investigation may be considered when the pattern is uncertain or when imaging would guide a treatment decision. A scan finding needs to be interpreted alongside symptoms; an image by itself does not prove that a visible nerve change is the cause of pain.",
+            "The examination may also look for tenderness at the joints, toe alignment, callus and the way pressure is spread across the foot. These details help check for other explanations such as a joint problem or stress injury. Avoid repeatedly squeezing the forefoot hard to reproduce a click: this can hurt and cannot confirm the diagnosis at home."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "What Can Help Before Considering a Procedure?",
+          "paragraphs": [
+            "A first step is often to reduce pressure on the forefoot. Try a shoe with enough width for the toes, a lower heel and a cushioned sole. A clinician or podiatrist may advise a metatarsal pad or insole; its position matters, so it should not simply press directly on the painful spot. Temporarily reduce activities that reliably provoke symptoms, then build back as comfort improves.",
+            "Keep a short record of which shoes and walking distances trigger symptoms and how quickly they ease when you rest or remove footwear. This can help you judge whether a change is helping. If a pad makes pressure or tingling worse, remove it and ask for advice about its position or whether a different support is appropriate.",
+            "You do not necessarily need to stop all activity. If walking or running brings on the pain, temporarily reduce the distance or choose a comfortable lower-impact activity while the forefoot settles. Increase walking gradually as symptoms allow instead of testing the foot with a sudden long walk.",
+            "If these changes are not enough, a foot specialist may discuss an injection or other treatment based on the assessment. An injection can help selected patients, but benefit varies and it does not replace checking the diagnosis or addressing shoe pressure. Ask what the injection is intended to improve, how long to wait before reviewing the result and what side effects to watch for. Surgery is usually reserved for severe, persistent symptoms after non-surgical options have been considered; it involves trade-offs such as recovery time, altered sensation and ongoing or recurrent pain."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "When Should You Seek Medical Advice?",
+          "paragraphs": [
+            "Arrange an assessment if forefoot pain is worsening, keeps returning, limits walking or has not improved after a short period of suitable footwear and activity changes. New tingling, weakness or numbness should also be discussed. Seek prompt care for severe pain after an injury, inability to bear weight, or a hot, red and rapidly swollen foot, especially if you feel unwell.",
+            "For a Jain Pain Clinic consultation, bring the shoes you use most, any insoles and a note of how long you can walk before symptoms begin. Explain exactly which toes are affected and whether removing the shoe changes the pain. A good plan should identify the likely source, explain whether imaging adds value and set a review point to judge whether the treatment is helping."
+          ]
+        }
+      ]
+    },
+    "resources": [
+      {"title": "Morton’s neuroma", "href": "https://www.nhs.uk/conditions/mortons-neuroma/", "source": "NHS"},
+      {"title": "Morton’s neuroma", "href": "https://www.guysandstthomas.nhs.uk/health-information/mortons-neuroma", "source": "Guy’s and St Thomas’ NHS Foundation Trust"},
+      {"title": "Interdigital neuralgia (Morton’s neuroma): patient guide", "href": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/inter-digital-neuralgia-mortons-neuroma", "source": "Royal National Orthopaedic Hospital"}
+    ],
+    "faqs": [
+      {"question":"What does Morton’s neuroma feel like?","answer":["People often describe burning or shooting pain near the toes, tingling, or a feeling like a pebble is in the shoe. Symptoms may worsen in narrow footwear or with walking."]},
+      {"question":"Is Morton’s neuroma a tumour?","answer":["Despite the name, it usually refers to thickening and irritation around a small nerve in the forefoot, not a nerve tumour."]},
+      {"question":"Can changing shoes help Morton’s neuroma?","answer":["A wider toe box, lower heel and cushioning can reduce pressure for some people. A clinician or podiatrist can advise whether a metatarsal pad or insole is suitable and how to position it."]},
+      {"question":"Do I need an MRI or ultrasound?","answer":["Not everyone needs imaging. A clinician may request ultrasound or another test if the diagnosis is uncertain or if the result could change treatment."]},
+      {"question":"Will an injection or surgery cure it?","answer":["Neither is guaranteed to provide lasting relief. These options are considered selectively when symptoms remain significant after assessment and appropriate non-surgical care."]}
+    ],
+    "canonicalPath": "/blog/burning-ball-of-foot-mortons-neuroma",
+    "ogImage": "/assets/blog/mortons-neuroma-forefoot-pain-hero.png",
+    "category": "Foot Pain",
+    "readTime": "7 min read",
+    "author": "Jain Pain Clinic",
+    "authorImage": "/assets/logo.png",
+    "publishedAt": "2026-11-30",
+    "publishedLabel": "November 30, 2026",
+    "cardImage": "/assets/blog/mortons-neuroma-forefoot-pain-hero.png",
+    "cardAlt": "Man supporting the ball of his foot with an illustrative nerve overlay and localized pain highlight",
+    "bannerImage": "/assets/blog/mortons-neuroma-forefoot-pain-hero.png",
+    "bannerAlt": "Man supporting the ball of his foot with an illustrative nerve overlay and localized pain highlight",
+    "bannerCaption": "AI-generated illustration. The anatomy overlay highlights the symptom area and is not a diagnostic image.",
+    "showTableOfContents": true
   }
 ];
 
