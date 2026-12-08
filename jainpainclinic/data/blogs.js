@@ -14150,6 +14150,233 @@ const rawBlogs = [
     "bannerAlt": "Man supporting the ball of his foot with an illustrative nerve overlay and localized pain highlight",
     "bannerCaption": "AI-generated illustration. The anatomy overlay highlights the symptom area and is not a diagnostic image.",
     "showTableOfContents": true
+  },
+  {
+    "slug": "chronic-migraine-headache-days-treatment",
+    "title": "Frequent Headaches: When Could It Be Chronic Migraine?",
+    "seoTitle": "Chronic Migraine: Symptoms, Diagnosis and Treatment | Jain Pain Clinic",
+    "description": "Headaches on many days each month may be chronic migraine. Learn the symptoms, how a headache diary helps, treatment approaches and when to seek urgent care.",
+    "keywords": "chronic migraine, migraine symptoms, frequent headaches, headache days per month, chronic migraine treatment, medication overuse headache, migraine diary",
+    "excerpt": "When headaches keep returning, counting headache days and noting associated symptoms can help identify chronic migraine and guide a more useful treatment plan.",
+    "heroSubtitle": "Frequent headaches deserve a clear diagnosis and a plan that addresses both attacks and prevention. A headache diary can make the pattern easier to see.",
+    "tags": ["Migraine", "Headache", "Chronic Pain", "Neurology"],
+    "content": {
+      "intro": "A headache has become part of the week you plan around. You may have to cancel work or family plans, avoid light and noise, or worry about taking pain medicine too often. Frequent headaches can have several causes, but one possibility is chronic migraine. The diagnosis depends on the number of headache days, how many have migraine features and how long the pattern has lasted. Recording those details can help your clinician choose treatment for the pattern you actually have.",
+      "blocks": [
+        {
+          "type": "section",
+          "heading": "What Is Chronic Migraine?",
+          "paragraphs": [
+            "Migraine is a neurological headache disorder, not simply a severe tension headache. An attack may cause throbbing or one-sided head pain, nausea, and sensitivity to light or sound. Some people experience aura, such as temporary visual or sensory symptoms, before or during the headache; many do not have aura.",
+            "Clinical criteria describe chronic migraine as headache on 15 or more days per month for over three months, with migraine features on at least eight of those days. The remaining headache days may feel milder or less typical. This threshold helps clinicians classify a pattern; it is not a reason to wait for months before seeking help when headaches are disrupting life."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Migraine Symptoms Can Change Between Attacks",
+          "paragraphs": [
+            "Migraine pain can be moderate to severe and may worsen with routine activity. Nausea, vomiting, light sensitivity or sound sensitivity can occur. Some people notice early signs such as yawning, fatigue, food cravings or difficulty concentrating. Aura symptoms usually develop gradually and are temporary, but new or unusual neurological symptoms need careful assessment rather than automatic attribution to migraine.",
+            "Not every migraine looks the same. Pain may switch sides, feel like pressure instead of throbbing, or occur without vomiting. A clinician looks at the whole pattern, including duration, associated symptoms, family history, examination and any changes over time."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Is Every Frequent Headache a Migraine?",
+          "paragraphs": [
+            [
+              {"type": "text", "text": "No. Tension-type headache, medication-overuse headache and headaches related to another medical problem can also become frequent. Neck disorders may contribute to head pain in some people, but neck stiffness alone does not prove that the headache is coming from the neck. Our guide to "},
+              {"type": "link", "text": "neck pain and headaches", "href": "/blog/neck-pain-and-headaches"},
+              {"type": "text", "text": " explains why the pattern and examination matter."}
+            ],
+            "Migraine and medication overuse can occur together, so they are not always competing explanations. A clinician considers whether the headache fits migraine, how often acute medicines are used and whether anything in the history calls for a different investigation. A new or clearly changing pattern deserves review, even if you have had migraines before."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "How to Track Headache Days",
+          "paragraphs": [
+            "A diary for several weeks can reveal details that are hard to recall in an appointment. Record each headache day, approximate duration, pain severity, nausea or sensitivity to light and sound, possible aura, menstrual timing if relevant, medicines taken and whether they helped. Note missed work, sleep disruption or activities you could not do. A phone calendar or simple notebook is enough.",
+            "The purpose is not to prove that a particular food or stressor caused every attack. Patterns can be useful, but migraine often has several contributing factors and not every trigger can be avoided. Bring the diary to the consultation so the clinician can distinguish headache days from migraine-feature days and review the number of acute-medicine days."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Could Frequent Pain Medicine Be Part of the Problem?",
+          "paragraphs": [
+            "When headaches become frequent, it is natural to reach for relief more often. For some people, regular use of acute headache medicines can contribute to medication-overuse headache and make the pattern harder to manage. NICE advises clinicians to consider this possibility when headaches develop or worsen after using triptans, opioids or combination pain medicines on 10 or more days a month, or paracetamol or anti-inflammatory medicines on 15 or more days a month, for at least three months.",
+            "These figures are a prompt for clinical review, not a self-diagnosis. Do not stop prescribed medicines abruptly without a plan. If overuse is suspected, the clinician can explain what to reduce, what short-term worsening may occur and how preventive treatment and follow-up will be arranged."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Treatment: Relieve Attacks and Reduce Their Frequency",
+          "paragraphs": [
+            "Migraine care usually has two parts. Acute treatment is taken for an attack, while preventive treatment aims to reduce how often headaches occur or how much they disrupt life. The right choices depend on your health, other medicines, attack pattern and response to previous treatment. A clinician may discuss migraine-specific medicines, anti-nausea treatment or preventive options; suitability and availability vary by patient and setting.",
+            "If headaches are frequent, severe or interfering with daily life, ask whether prevention should be considered rather than relying only on rescue medication. Preventive medicines often need gradual adjustment and time to assess benefit. Keep track of headache days, function and side effects, and attend the planned review so the treatment can be continued, changed or tapered based on response.",
+            "Regular meals, hydration, consistent sleep and gradual physical activity can support migraine management, though lifestyle changes are not a substitute for medical treatment when attacks are disabling. Avoid overly restrictive diets unless a clinician has identified a clear reason. The aim is a realistic routine that can be sustained, not a perfect list of things to avoid."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "When Is Headache an Emergency?",
+          "paragraphs": [
+            "Seek urgent medical help for a sudden, explosive headache that reaches maximum intensity quickly, a headache with new weakness, confusion, fainting, seizure or persistent vision loss, or pain with fever and a stiff neck. A new headache after a significant head injury also needs prompt assessment. These symptoms can have causes other than migraine and should not be managed at home as a familiar attack.",
+            "Arrange a clinical review if your headache pattern changes, attacks are becoming more frequent, usual treatment stops helping or you are using acute medicines on many days. A headache that begins after age 50, during pregnancy or soon after delivery, or in the setting of cancer or immune suppression also deserves timely assessment."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "What to Bring to a Headache Consultation",
+          "paragraphs": [
+            "Bring your diary, a list of medicines and the number of days each is used, and any previous assessments or scans. Explain what an attack feels like, how long it lasts, what symptoms come with it and how it affects work, sleep and family responsibilities. Mention new neurological symptoms clearly and describe whether they were gradual or sudden.",
+            "At Jain Pain Clinic, assessment can help clarify whether headaches fit migraine, neck-related pain, medication overuse or another pattern. A useful plan explains what the working diagnosis is, what each treatment is meant to change and when you will review progress."
+          ]
+        }
+      ]
+    },
+    "resources": [
+      {"title": "Headaches in over 12s: diagnosis and management", "href": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations", "source": "NICE guideline CG150"},
+      {"title": "Migraine", "href": "https://www.nhs.uk/conditions/migraine/", "source": "NHS"},
+      {"title": "International Classification of Headache Disorders, 3rd edition", "href": "https://ichd-3.org/1-migraine/1-3-chronic-migraine/", "source": "International Headache Society"}
+    ],
+    "faqs": [
+      {"question": "How many headache days count as chronic migraine?", "answer": ["The clinical criteria use headache on at least 15 days per month for more than three months, with migraine features on at least eight days. A clinician should assess the pattern and other possible causes."]},
+      {"question": "Can migraine happen without aura?", "answer": ["Yes. Many people with migraine do not experience aura. Aura is a group of temporary neurological symptoms that may occur before or during some attacks."]},
+      {"question": "Can taking painkillers too often worsen headaches?", "answer": ["Frequent use of acute headache medicines can contribute to medication-overuse headache in some people. Track medicine days and discuss the pattern with a clinician before changing prescribed treatment."]},
+      {"question": "Should I keep a migraine diary?", "answer": ["A diary can help show headache frequency, associated symptoms, medicines used and impact on daily life. Even a simple calendar can make the consultation more useful."]},
+      {"question": "When should a headache be assessed urgently?", "answer": ["A sudden severe headache, new weakness or confusion, seizure, persistent vision loss, fever with a stiff neck, or headache after significant injury needs urgent medical assessment."]}
+    ],
+    "canonicalPath": "/blog/chronic-migraine-headache-days-treatment",
+    "ogImage": "/assets/blog/chronic-migraine-headache-hero.png",
+    "category": "Headache",
+    "readTime": "8 min read",
+    "author": "Jain Pain Clinic",
+    "authorImage": "/assets/logo.png",
+    "publishedAt": "2026-12-04",
+    "publishedLabel": "December 4, 2026",
+    "cardImage": "/assets/blog/chronic-migraine-headache-hero.png",
+    "cardAlt": "Man pressing his temple during a headache, with a subtle cranial nerve anatomy overlay and localized pain highlight",
+    "bannerImage": "/assets/blog/chronic-migraine-headache-hero.png",
+    "bannerAlt": "Man pressing his temple during a headache, with a subtle cranial nerve anatomy overlay and localized pain highlight",
+    "bannerCaption": "AI-generated illustration. The anatomy overlay is illustrative and is not a diagnostic image.",
+    "showTableOfContents": true
+  },
+  {
+    "slug": "neuropathic-pain-burning-shooting-nerve-pain",
+    "title": "Neuropathic Pain: Why Nerve Pain Can Burn, Shoot or Tingle",
+    "seoTitle": "Neuropathic Pain: Symptoms, Causes and Treatment | Jain Pain Clinic",
+    "description": "Burning, electric-shock pain, tingling or pain from light touch can be neuropathic. Learn common causes, how nerve pain is assessed and what treatment may involve.",
+    "keywords": "neuropathic pain, nerve pain symptoms, burning nerve pain, shooting pain, tingling and numbness, nerve pain treatment, chronic nerve pain",
+    "excerpt": "Nerve-related pain can feel burning, shooting or unusually sensitive to touch. Learn why the pattern matters and how treatment is planned around its cause.",
+    "heroSubtitle": "Nerve pain is a clinical description, not a diagnosis by itself. Finding the underlying nerve problem helps guide a safer, more targeted plan.",
+    "tags": ["Neuropathic Pain", "Nerve Pain", "Chronic Pain", "Pain Management"],
+    "content": {
+      "intro": "A bedsheet brushing your foot feels painful. Or you have burning, tingling or electric-shock sensations that continue after the original injury has healed. These experiences can occur with neuropathic pain, which is pain caused by a disease or injury affecting the body’s sensory nervous system. The phrase describes a type of pain; it does not identify the cause on its own. A useful assessment looks for a nerve-related pattern, checks for treatable underlying conditions and sets expectations for gradual management.",
+      "blocks": [
+        {
+          "type": "section",
+          "heading": "What Does Neuropathic Pain Feel Like?",
+          "paragraphs": [
+            "People describe nerve pain in different ways: burning, pins and needles, stabbing, shooting or electric shocks. The painful area may feel numb at the same time, or ordinary contact such as clothing, a light touch or cool air may hurt. Some people notice altered temperature sensation or weakness, depending on which nerves are affected.",
+            "These descriptions can suggest nerve involvement, but they do not prove it. Muscle, joint and inflammatory conditions can also cause burning or sharp pain, and more than one type of pain can be present together. The location and distribution of symptoms, examination findings and possible cause all matter."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Common Causes and Examples",
+          "paragraphs": [
+            "Neuropathic pain can follow nerve compression, injury, infection or disease affecting nerves. Examples include diabetic neuropathy, pain after shingles, some chemotherapy-related nerve problems and nerve-root irritation such as sciatica. Trigeminal neuralgia causes a distinctive pattern of facial nerve pain. The affected nerve and underlying condition determine which symptoms appear and which treatments make sense.",
+            [
+              {"type": "text", "text": "Our articles on "},
+              {"type": "link", "text": "painful diabetic neuropathy", "href": "/blog/painful-diabetic-neuropathy-sugar-damages-nerves"},
+              {"type": "text", "text": ", "},
+              {"type": "link", "text": "pain after shingles", "href": "/blog/pain-after-shingles-postherpetic-neuralgia"},
+              {"type": "text", "text": ", "},
+              {"type": "link", "text": "trigeminal neuralgia", "href": "/blog/electric-shock-pain-in-face-trigeminal-neuralgia"},
+              {"type": "text", "text": " and "},
+              {"type": "link", "text": "sciatica", "href": "/blog/sciatica-when-to-see-specialist"},
+              {"type": "text", "text": " explain several of these specific patterns. A general label should not replace assessment for a new or changing symptom."}
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "How Is Nerve Pain Assessed?",
+          "paragraphs": [
+            "A clinician will ask when the pain began, whether it followed an illness or injury, where it travels and what sensations accompany it. They may check strength, reflexes, sensation, balance and the skin or joint in the affected area. The examination can help determine whether a single nerve, a nerve root or a wider process may be involved.",
+            "Tests are chosen to answer a specific question. Depending on the history, these may include blood tests for a contributing condition, nerve-conduction studies or imaging. Not everyone needs all of these tests, and a normal scan does not automatically rule out nerve pain. The results need to fit the symptom pattern and examination.",
+            "Tell the clinician if you have diabetes, cancer treatment, recent shingles, a new medicine, alcohol use that may affect nerves, or any new weakness. Bring a list of medicines and note whether symptoms are one-sided, spreading, constant or triggered by touch."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Treatment Starts With the Cause and the Impact",
+          "paragraphs": [
+            "When possible, care includes addressing the cause: for example, reviewing glucose management in diabetes, checking a suspected nerve compression or adjusting a treatment plan after chemotherapy with the treating team. Pain control is also important, especially when symptoms disturb sleep, walking, hand use or work. Improvement may take time and can involve more than one approach.",
+            "Medicines used for nerve pain are not the same as ordinary painkillers, and they do not work equally well for everyone. Depending on the diagnosis, a clinician may discuss specific prescription medicines, start at a low dose and adjust gradually while monitoring benefit and side effects. Do not start, increase or stop medicines such as gabapentinoids or antidepressants without medical advice; some need careful tapering.",
+            "For a small area of nerve pain, a topical treatment may be considered in selected cases. Rehabilitation, pacing, sleep support and gradual activity can help protect function while symptoms are treated. A plan should identify a realistic goal, such as walking farther or sleeping better, and set a point to review whether the balance of benefit and side effects is acceptable."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "When Are Injections or Other Procedures Considered?",
+          "paragraphs": [
+            "A nerve block or another procedure may be considered when assessment identifies a specific pain source and simpler care has not provided enough relief. Procedures can have diagnostic or temporary therapeutic roles in selected conditions, but they do not treat every cause of neuropathic pain and cannot guarantee lasting relief. The expected outcome depends on the nerve involved and the underlying problem.",
+            "Before agreeing to a procedure, ask what structure is being targeted, how success will be measured, what alternatives remain and what risks apply. At Jain Pain Clinic, the aim is to match the intervention to a supported diagnosis and combine it with a wider plan for movement, sleep and daily function."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Protect Sensation and Maintain Daily Function",
+          "paragraphs": [
+            "Reduced sensation can make it harder to notice a blister, burn or pressure injury, particularly in the feet. If you have numbness, check the skin regularly, wear well-fitting footwear and seek advice about any wound that is not healing. Avoid placing heat packs directly on an area that feels numb because you may not sense a burn developing.",
+            "Pain can lead people to stop moving completely, but prolonged inactivity may reduce strength and confidence. Ask for guidance on safe, gradual activity that fits your cause of pain. Track a few useful outcomes, such as sleep, walking distance, hand function or tolerance of clothing, rather than judging progress only by the pain number."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "When Should You Seek Urgent Review?",
+          "paragraphs": [
+            "Seek urgent care for sudden or rapidly worsening weakness, new loss of bladder or bowel control, numbness around the groin or saddle area, or a limb that becomes suddenly cold, pale or severely painful. New facial droop, speech difficulty or weakness on one side can indicate a stroke and requires emergency help.",
+            "Arrange a prompt appointment for progressive numbness, unexplained weakness, rapidly spreading symptoms, pain after a serious injury or a new wound in an area with reduced sensation. Early review may help identify a treatable cause and reduce the risk of avoidable complications."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "What to Bring to a Pain Consultation",
+          "paragraphs": [
+            "Write down when symptoms began, how they have changed and what the affected area feels like. List medicines and supplements, previous treatments and relevant health conditions. Note the everyday task most affected, such as fastening buttons, walking, sleeping or standing at work.",
+            "A useful treatment plan explains whether the pain pattern appears neuropathic, what cause is being investigated, what each treatment is intended to improve and when progress will be reviewed. If the diagnosis remains uncertain, ask what additional information would help clarify it."
+          ]
+        }
+      ]
+    },
+    "resources": [
+      {"title": "What is neuropathic pain? A guide for patients", "href": "https://www.iasp-pain.org/resources/fact-sheets/what-is-neuropathic-pain-a-guide-for-patients/", "source": "International Association for the Study of Pain"},
+      {"title": "Neuropathic pain in adults: pharmacological management", "href": "https://www.nice.org.uk/guidance/cg173/chapter/Recommendations", "source": "NICE guideline CG173"},
+      {"title": "An overview of neuropathic pain and its impact", "href": "https://www.iasp-pain.org/resources/fact-sheets/an-overview-of-neuropathic-pain-and-its-impact/", "source": "International Association for the Study of Pain"}
+    ],
+    "faqs": [
+      {"question": "What is the difference between nerve pain and neuropathic pain?", "answer": ["Nerve pain is a common phrase. Neuropathic pain is a clinical description for pain caused by a disease or injury affecting the sensory nervous system; a clinician still needs to assess the cause."]},
+      {"question": "Does burning pain always mean nerve damage?", "answer": ["No. Burning can occur with several conditions. The symptom pattern, examination and, when needed, tests help determine whether a nerve problem is present."]},
+      {"question": "Can neuropathic pain be treated?", "answer": ["Treatment may address the underlying cause and reduce pain or improve function. The plan depends on the nerve involved and individual response; medicines often need careful adjustment and review."]},
+      {"question": "Are nerve-pain medicines the same as regular painkillers?", "answer": ["Not always. Some medicines used for neuropathic pain work differently from standard painkillers and need clinician-guided dosing, monitoring and gradual changes when stopping."]},
+      {"question": "When is nerve pain an emergency?", "answer": ["Sudden weakness, loss of bladder or bowel control, saddle numbness, or stroke symptoms such as facial droop or speech difficulty need emergency assessment."]}
+    ],
+    "canonicalPath": "/blog/neuropathic-pain-burning-shooting-nerve-pain",
+    "ogImage": "/assets/blog/neuropathic-pain-nerve-symptoms-hero.png",
+    "category": "Neuropathic Pain",
+    "readTime": "8 min read",
+    "author": "Jain Pain Clinic",
+    "authorImage": "/assets/logo.png",
+    "publishedAt": "2026-12-08",
+    "publishedLabel": "December 8, 2026",
+    "cardImage": "/assets/blog/neuropathic-pain-nerve-symptoms-hero.png",
+    "cardAlt": "Man touching his forearm with subtle peripheral nerve overlays and localized warm pain highlights",
+    "bannerImage": "/assets/blog/neuropathic-pain-nerve-symptoms-hero.png",
+    "bannerAlt": "Man touching his forearm with subtle peripheral nerve overlays and localized warm pain highlights",
+    "bannerCaption": "AI-generated illustration. The nerve overlay is illustrative and is not a diagnostic image.",
+    "showTableOfContents": true
   }
 ];
 
