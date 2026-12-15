@@ -14218,6 +14218,14 @@ const rawBlogs = [
         },
         {
           "type": "section",
+          "heading": "Sphenopalatine Ganglion Block Followed by RFA",
+          "paragraphs": [
+            "For a small number of people whose headache remains difficult to control, a specialist may discuss a sphenopalatine ganglion (SPG) block as an additional option. The SPG is a nerve cluster behind the nose involved in some head and facial pain pathways. A block places local anaesthetic near the cluster and may give temporary relief, but the response varies and migraine studies have not established a reliable, lasting benefit.",
+            "If a carefully selected patient has a useful response to the block, the specialist may discuss SPG radiofrequency ablation (RFA) as a possible next step. RFA uses heat or pulsed radiofrequency energy to alter pain signalling; it is not a guaranteed or established long-term treatment for chronic migraine. Published evidence for SPG procedures is stronger in cluster headache, and evidence for migraine remains limited. The diagnosis, prior treatments, expected benefits, alternatives and procedure risks should be reviewed together before deciding. SPG procedures do not replace standard acute or preventive migraine care."
+          ]
+        },
+        {
+          "type": "section",
           "heading": "When Is Headache an Emergency?",
           "paragraphs": [
             "Seek urgent medical help for a sudden, explosive headache that reaches maximum intensity quickly, a headache with new weakness, confusion, fainting, seizure or persistent vision loss, or pain with fever and a stiff neck. A new headache after a significant head injury also needs prompt assessment. These symptoms can have causes other than migraine and should not be managed at home as a familiar attack.",
@@ -14236,8 +14244,8 @@ const rawBlogs = [
     },
     "resources": [
       {"title": "Headaches in over 12s: diagnosis and management", "href": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations", "source": "NICE guideline CG150"},
-      {"title": "Migraine", "href": "https://www.nhs.uk/conditions/migraine/", "source": "NHS"},
-      {"title": "International Classification of Headache Disorders, 3rd edition", "href": "https://ichd-3.org/1-migraine/1-3-chronic-migraine/", "source": "International Headache Society"}
+      {"title": "International Classification of Headache Disorders, 3rd edition", "href": "https://ichd-3.org/1-migraine/1-3-chronic-migraine/", "source": "International Headache Society"},
+      {"title": "Sphenopalatine ganglion: block, radiofrequency ablation and neurostimulation — a systematic review", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5745368/", "source": "The Journal of Headache and Pain"}
     ],
     "faqs": [
       {"question": "How many headache days count as chronic migraine?", "answer": ["The clinical criteria use headache on at least 15 days per month for more than three months, with migraine features on at least eight days. A clinician should assess the pattern and other possible causes."]},
@@ -14376,6 +14384,221 @@ const rawBlogs = [
     "bannerImage": "/assets/blog/neuropathic-pain-nerve-symptoms-hero.png",
     "bannerAlt": "Man touching his forearm with subtle peripheral nerve overlays and localized warm pain highlights",
     "bannerCaption": "AI-generated illustration. The nerve overlay is illustrative and is not a diagnostic image.",
+    "showTableOfContents": true
+  },
+  {
+    "slug": "jaw-pain-when-chewing-temporomandibular-disorder",
+    "title": "Jaw Pain When Chewing: Could It Be a TMJ Disorder?",
+    "seoTitle": "Jaw Pain and TMJ Disorders: Symptoms and Treatment | Jain Pain Clinic",
+    "description": "Jaw pain with chewing, temple aches or a locked jaw may be temporomandibular disorder. Learn common symptoms, what assessment involves and which conservative steps can help.",
+    "keywords": "jaw pain when chewing, TMJ disorder symptoms, temporomandibular joint pain, jaw clicking pain, jaw locking treatment, TMD treatment",
+    "excerpt": "Pain around the jaw, ear or temple can make eating and talking uncomfortable. Learn when it may be TMD and why gentle, reversible care is usually the place to start.",
+    "heroSubtitle": "Jaw joint sounds are common, but painful clicking, restricted opening or chewing pain deserve a closer look at the whole jaw and face.",
+    "tags": ["Jaw Pain", "TMJ Disorder", "Facial Pain", "Pain Assessment"],
+    "content": {
+      "intro": "Your jaw aches when you chew, or opening wide brings a click near the ear. The discomfort may spread towards the temple or neck and make meals tiring. Temporomandibular disorders (TMD) are a group of problems involving the jaw joint and the muscles that move it. Many improve with simple care, but tooth problems, facial nerve pain and other conditions can feel similar. The pattern of pain and an examination help decide what to do next.",
+      "blocks": [
+        {
+          "type": "section",
+          "heading": "What Are the TMJ and TMD?",
+          "paragraphs": [
+            "The temporomandibular joints sit just in front of the ears and connect the lower jaw to the skull. Muscles and other tissues help the jaw move for speaking, yawning and chewing. TMD is an umbrella term for pain or movement problems involving these joints or the surrounding muscles; it is not one single disease.",
+            "A clicking or popping sound without pain or restricted movement is common and often does not require treatment. Painful clicking, tenderness, stiffness, difficulty opening the mouth or episodes of locking are more relevant symptoms to discuss with a clinician or dentist."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Common Symptoms and What Can Aggravate Them",
+          "paragraphs": [
+            "TMD may cause aching in the jaw, face, ear area or temple. Chewing, yawning or prolonged talking can make it more noticeable. Some people report jaw stiffness, reduced opening, a change in how the teeth meet, or a headache around the temples. Symptoms may fluctuate and can be worse during periods of clenching, poor sleep or stress.",
+            "There is rarely one simple explanation. Jaw muscle overuse, clenching or grinding, an injury, joint changes and other factors may contribute. Stress can amplify muscle tension and pain, but it does not mean the pain is imagined. Likewise, noticing a click does not by itself show that the joint is damaged or out of place."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Could Jaw Pain Be a Tooth or Nerve Problem Instead?",
+          "paragraphs": [
+            "A cracked tooth, dental infection, gum problem, ear condition or facial nerve disorder can cause pain near the jaw. Tooth pain is often linked to a specific tooth, temperature or biting pressure. Trigeminal neuralgia more often causes brief electric-shock-like attacks triggered by light touch, washing or talking; our guide to [trigeminal neuralgia](/blog/electric-shock-pain-in-face-trigeminal-neuralgia) describes that pattern. These clues overlap, so they are not a way to diagnose yourself.",
+            "A painful, swollen face, fever, bad taste or difficulty swallowing may point to a dental infection and needs prompt dental or medical assessment. If you are unsure whether pain is coming from a tooth, jaw joint or nerve, start with a clinician or dentist who can examine the area and direct you to the right service."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "How Is TMD Assessed?",
+          "paragraphs": [
+            "Assessment usually starts with the history: where the pain is, how long it has been present, whether chewing or opening changes it and whether the jaw locks. The clinician or dentist may examine jaw movement, tenderness in the joint and chewing muscles, teeth and bite, and the head and neck. They may also ask about headaches, sleep, clenching and previous injury.",
+            "There is no single test that confirms every type of TMD. Imaging is considered when examination suggests a structural problem or when the result would change management. Many people do not need a scan. A painless click alone is not a reason for imaging or treatment."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "What Can You Try First?",
+          "paragraphs": [
+            "For a short flare, temporarily choose softer foods and cut tougher food into smaller pieces. Avoid gum, nail biting, chewing pen tops and repeatedly testing how wide the jaw opens. When resting, let the teeth stay slightly apart rather than clenching them together. These are short-term ways to reduce unnecessary loading, not a reason to avoid normal jaw movement indefinitely.",
+            "As pain settles, gradually return to your usual range of foods instead of staying on a restricted diet. If chewing remains difficult or you are losing weight because eating hurts, arrange an assessment rather than continuing to manage it alone.",
+            "A wrapped warm or cool pack may ease discomfort; use whichever feels better and protect the skin. Gentle massage around the chewing muscles and relaxed, comfortable jaw movement may also help. Do not force a stretch through sharp pain or follow an aggressive exercise routine without advice. A dentist, doctor or physiotherapist can show you suitable exercises if movement is restricted.",
+            "Pain medicines may be considered for a short period if they are safe for you. Check with a pharmacist or clinician if you have other health conditions, take regular medicines, are pregnant or are unsure. Persistent symptoms may benefit from a broader plan that addresses clenching habits, sleep, stress and daily function."
+          ],
+          "list": {
+            "type": "ul",
+            "items": [
+              "Choose softer foods temporarily during a painful flare.",
+              "Reduce gum chewing, nail biting and daytime jaw clenching.",
+              "Keep the jaw moving gently within a comfortable range.",
+              "Arrange assessment if pain or limited opening is not improving."
+            ]
+          }
+        },
+        {
+          "type": "section",
+          "heading": "Which Treatments Need Caution?",
+          "paragraphs": [
+            "If symptoms continue, a dentist or clinician may recommend jaw physiotherapy, a tailored exercise plan, behavioural strategies or a dental splint for selected patients. A splint should be assessed and monitored by a dental professional; it is not a universal fix for every click or jaw ache.",
+            "Treatments that permanently change the bite or teeth, or surgery on the jaw joint, are not usual first steps for a new jaw-pain complaint. Evidence for some procedures and injections is limited, and the risks depend on the exact diagnosis. Ask what problem a treatment is meant to address, what benefit is realistic and whether a reversible option can be tried first."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "When Should You Seek Medical or Dental Advice?",
+          "paragraphs": [
+            "Arrange an appointment if jaw pain persists, keeps returning, affects eating or sleep, or you cannot open your mouth normally. Seek urgent dental or medical care for facial swelling with fever, difficulty swallowing or breathing, a jaw that becomes locked open or shut, or significant pain after an injury. Sudden facial weakness or new neurological symptoms also need urgent assessment.",
+            "For a Jain Pain Clinic consultation, bring a list of medicines, prior dental or jaw assessments and examples of the movements that trigger pain. A useful plan should clarify whether the likely source is joint, muscle, tooth or nerve related and identify the appropriate clinician if dental or specialist care is needed."
+          ]
+        }
+      ]
+    },
+    "resources": [
+      {"title": "Temporomandibular disorder", "href": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/", "source": "NHS"},
+      {"title": "TMD: symptoms, diagnosis and treatment", "href": "https://www.nidcr.nih.gov/health-info/tmd", "source": "National Institute of Dental and Craniofacial Research"},
+      {"title": "Temporomandibular disorder", "href": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/temporomandibular-disorder", "source": "University College London Hospitals NHS Foundation Trust"}
+    ],
+    "faqs": [
+      {"question": "Does jaw clicking always mean I have a TMJ disorder?", "answer": ["No. A click without pain or limited movement is common and often needs no treatment. Painful clicking, locking or difficulty opening the mouth should be assessed."]},
+      {"question": "Can stress make jaw pain worse?", "answer": ["Clenching and muscle tension can contribute to symptoms, and stress or poor sleep may make pain harder to manage. This does not mean the pain is imaginary; it is one part of a broader assessment."]},
+      {"question": "Should I stop moving my jaw if it hurts?", "answer": ["A short period of softer foods and avoiding extreme opening may help during a flare, but prolonged complete restriction can increase stiffness. Gentle comfortable movement is usually preferable; seek advice if opening is limited."]},
+      {"question": "Do I need surgery for TMD?", "answer": ["Most people do not need surgery. Conservative, reversible care is generally considered first, and procedures are reserved for selected cases after specialist assessment."]},
+      {"question": "When is jaw pain urgent?", "answer": ["Facial swelling with fever, difficulty swallowing or breathing, a jaw locked open or shut, significant injury, or new facial weakness needs urgent medical or dental care."]}
+    ],
+    "canonicalPath": "/blog/jaw-pain-when-chewing-temporomandibular-disorder",
+    "ogImage": "/assets/blog/tmj-jaw-pain-chewing-hero.png",
+    "category": "Facial Pain",
+    "readTime": "7 min read",
+    "author": "Jain Pain Clinic",
+    "authorImage": "/assets/logo.png",
+    "publishedAt": "2026-12-12",
+    "publishedLabel": "December 12, 2026",
+    "cardImage": "/assets/blog/tmj-jaw-pain-chewing-hero.png",
+    "cardAlt": "Man gently touching his jaw joint with a subtle jaw anatomy overlay and localized pain highlight",
+    "bannerImage": "/assets/blog/tmj-jaw-pain-chewing-hero.png",
+    "bannerAlt": "Man gently touching his jaw joint with a subtle jaw anatomy overlay and localized pain highlight",
+    "bannerCaption": "AI-generated illustration. The anatomy overlay is illustrative and is not a diagnostic image.",
+    "showTableOfContents": true
+  },
+  {
+    "slug": "rheumatoid-arthritis-pain-morning-stiffness-joint-swelling",
+    "title": "Rheumatoid Arthritis Pain: Morning Stiffness, Swelling and What Helps",
+    "seoTitle": "Rheumatoid Arthritis Pain: Symptoms and Treatment | Jain Pain Clinic",
+    "description": "Persistent swollen, tender joints and prolonged morning stiffness may need assessment for rheumatoid arthritis. Learn about diagnosis, early treatment and managing pain alongside rheumatology care.",
+    "keywords": "rheumatoid arthritis pain, rheumatoid arthritis symptoms, morning joint stiffness, swollen finger joints, rheumatoid arthritis treatment, joint pain and fatigue",
+    "excerpt": "Painful swollen joints and stiffness after waking can have several causes. Learn which patterns deserve prompt review and why pain relief should accompany, not replace, treatment of inflammation.",
+    "heroSubtitle": "Persistent joint swelling needs timely assessment. Treating inflammation early can protect function, while a wider pain plan can help with daily life.",
+    "tags": ["Rheumatoid Arthritis", "Joint Pain", "Morning Stiffness", "Chronic Pain"],
+    "content": {
+      "intro": "Your fingers feel stiff when you wake, and several knuckles look puffy or feel warm. The stiffness eases a little as you move, but pain and fatigue keep returning. Rheumatoid arthritis (RA) is one possible cause of persistent inflammatory joint symptoms. It is not the same as ordinary wear-and-tear arthritis, and symptoms alone cannot confirm it. Early assessment matters because treatment directed at inflammation can reduce the risk of ongoing joint damage.",
+      "blocks": [
+        {
+          "type": "section",
+          "heading": "What Is Rheumatoid Arthritis?",
+          "paragraphs": [
+            "RA is an autoimmune inflammatory disease. The immune system mistakenly attacks the lining of joints, causing inflammation, pain, swelling and stiffness. It often begins in small joints of the hands and feet and may affect more than one joint. Symptoms are often present on both sides, although the pattern is not identical for everyone.",
+            "RA can also cause fatigue, low energy, reduced appetite or other symptoms beyond the joints. It is a long-term condition, but treatment has improved considerably. The aim is to control inflammation, protect joints and help people maintain daily activities.",
+            "In some people, inflammation can affect areas outside the joints, including the eyes, lungs or blood vessels. Report new breathlessness, persistent eye symptoms or other unusual changes to your healthcare team, particularly if you already have an RA diagnosis."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Symptoms: Pain, Swelling and Stiffness After Rest",
+          "paragraphs": [
+            "Joint pain and stiffness may be most noticeable in the morning or after sitting still. Affected joints can feel warm, tender or visibly swollen, and it may be difficult to make a fist, fasten buttons or walk comfortably. Symptoms can fluctuate, with periods when inflammation becomes more active. Fatigue may occur even when the visible joint symptoms seem modest.",
+            "Morning stiffness lasting longer than a brief warm-up can be a clue, but there is no single duration that diagnoses RA. Osteoarthritis, crystal arthritis and other conditions can also cause joint pain or swelling. A clinician considers the distribution, examination, duration and other symptoms rather than relying on one feature."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "When Should Persistent Joint Swelling Be Checked?",
+          "paragraphs": [
+            "Arrange medical review if one or more joints remain swollen, warm or stiff, particularly when small joints of the hands or feet are involved or several joints are affected. Do not wait for severe pain before seeking advice. Persistent synovitis—swelling from inflammation in the joint lining—needs assessment even if symptoms come and go.",
+            "A normal inflammatory blood test or negative rheumatoid factor does not always exclude early RA. NICE recommends specialist assessment for suspected persistent synovitis of unclear cause and urgent referral in some patterns, including small-joint or multiple-joint involvement. Investigations should not delay referral when the clinical picture warrants it."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "How Is Rheumatoid Arthritis Diagnosed?",
+          "paragraphs": [
+            "A clinician asks which joints are affected, when symptoms began, how long stiffness lasts and whether swelling is present. Examination looks for synovitis, movement limits and functional changes. Blood tests may include rheumatoid factor, anti-CCP antibodies and markers of inflammation. X-rays or other imaging may help assess joint changes or clarify the diagnosis.",
+            "No single blood test confirms or rules out every case. Some people with RA have negative antibody results, while a positive result alone does not diagnose RA without the clinical context. If a specialist referral is needed, do not postpone it while waiting for every test to be completed."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Why Early Disease-Modifying Treatment Matters",
+          "paragraphs": [
+            "Painkillers may reduce symptoms, but they do not control the immune inflammation that drives RA. Rheumatologists use disease-modifying anti-rheumatic drugs (DMARDs) to reduce disease activity and lower the risk of joint damage. Treatment is tailored and monitored with blood tests and regular reviews; medicines can take time to show their full effect.",
+            "Do not stop or change a DMARD because pain improves or returns without speaking to your rheumatology team. If treatment is not controlling the disease, the team can adjust the plan. A treat-to-target approach aims for remission or low disease activity, with monitoring and changes when needed.",
+            "Steroids or anti-inflammatory medicines may have a role in selected situations, but they have specific risks and are not a substitute for long-term disease control. Discuss benefits, side effects, pregnancy plans, infections and other medicines with the prescriber."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Movement, Hand Function and Fatigue",
+          "paragraphs": [
+            "When inflammation is being treated, a physiotherapist or occupational therapist can help with strength, joint movement, hand function and practical adaptations. Gentle regular movement can support fitness and confidence. The right exercise depends on which joints are active and how severe symptoms are; scale activity with professional advice if a joint is hot and swollen.",
+            "Pacing demanding tasks, using larger joints where possible and arranging rest breaks may help conserve energy during a flare. Sleep, mood and stress also affect how manageable pain feels. These supports complement medical treatment; they do not replace DMARDs or rheumatology follow-up."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "Why Pain Can Continue Even When Inflammation Is Better",
+          "paragraphs": [
+            "Some people continue to have pain after inflammation is under better control. Possible contributors include existing joint changes, tendon or muscle problems, osteoarthritis, nerve irritation, poor sleep or a sensitised pain system. This does not mean the pain is imagined, and it does not automatically mean RA is active again. A review can check for a flare and consider other causes.",
+            "A pain specialist may help with symptom management, function and selected procedures when appropriate, working alongside the rheumatologist. The rheumatology team remains responsible for monitoring inflammatory disease and DMARD treatment. A joined-up plan should make clear which clinician to contact if joints become newly swollen or medication causes side effects."
+          ]
+        },
+        {
+          "type": "section",
+          "heading": "When to Seek Urgent Care and What to Bring",
+          "paragraphs": [
+            "Seek prompt medical advice if a joint suddenly becomes very hot, red and painful, especially if you have a fever or take immune-suppressing medicines; infection needs to be considered. New chest pain, breathlessness, sudden weakness or a severe medication reaction also requires urgent assessment.",
+            "For an appointment, note which joints swell, how long morning stiffness lasts, how symptoms affect tasks and all medicines you take. Bring previous blood tests or imaging if available. Ask what the working diagnosis is, whether specialist referral is needed, how treatment will be monitored and whom to contact during a flare."
+          ]
+        }
+      ]
+    },
+    "resources": [
+      {"title": "Rheumatoid arthritis in adults: management", "href": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations", "source": "NICE guideline NG100"},
+      {"title": "Rheumatoid arthritis: symptoms", "href": "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/", "source": "NHS"},
+      {"title": "Rheumatoid arthritis", "href": "https://www.nhs.uk/conditions/rheumatoid-arthritis/", "source": "NHS"}
+    ],
+    "faqs": [
+      {"question": "Does rheumatoid arthritis usually affect both hands?", "answer": ["It often affects similar joints on both sides, but this pattern is not present in everyone. A clinician considers the full symptom history and examination."]},
+      {"question": "Does a negative rheumatoid factor mean I do not have RA?", "answer": ["No. Blood tests are interpreted with the examination and other findings. Some people with RA have negative antibody tests, so persistent joint swelling still needs assessment."]},
+      {"question": "Can painkillers stop rheumatoid arthritis from damaging joints?", "answer": ["Painkillers may ease symptoms but do not control the underlying inflammation. Disease-modifying treatment and rheumatology monitoring are central to reducing disease activity and joint damage."]},
+      {"question": "Should I exercise with rheumatoid arthritis?", "answer": ["Appropriate movement and exercise can support strength and function. A physiotherapist can tailor activity to your joints and symptoms, especially during a flare."]},
+      {"question": "Why might I still hurt when my RA is controlled?", "answer": ["Pain can have several contributors, including joint changes, tendon or muscle problems, sleep disruption or nerve-related pain. A review can check for active inflammation and other causes."]}
+    ],
+    "canonicalPath": "/blog/rheumatoid-arthritis-pain-morning-stiffness-joint-swelling",
+    "ogImage": "/assets/blog/rheumatoid-arthritis-hand-joint-pain-hero.png",
+    "category": "Joint Pain",
+    "readTime": "8 min read",
+    "author": "Jain Pain Clinic",
+    "authorImage": "/assets/logo.png",
+    "publishedAt": "2026-12-15",
+    "publishedLabel": "December 15, 2026",
+    "cardImage": "/assets/blog/rheumatoid-arthritis-hand-joint-pain-hero.png",
+    "cardAlt": "Man supporting his hand and wrist with a subtle small-joint anatomy overlay and pain highlights",
+    "bannerImage": "/assets/blog/rheumatoid-arthritis-hand-joint-pain-hero.png",
+    "bannerAlt": "Man supporting his hand and wrist with a subtle small-joint anatomy overlay and pain highlights",
+    "bannerCaption": "AI-generated illustration. The anatomy overlay is illustrative and is not a diagnostic image.",
     "showTableOfContents": true
   }
 ];
